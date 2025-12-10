@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Image Gallery</h1>
+
+    <!-- Search Bar -->
+    <input type="text" id="search" placeholder="Search images...">
+
+    <!-- Category Filter -->
+    <select id="filter">
+        <option value="all">All</option>
+        <option value="nature">Nature</option>
+        <option value="animals">Animals</option>
+        <option value="cars">Cars</option>
+    </select>
+
+    <!-- Dark Mode -->
+    <button id="darkModeBtn">🌙 Dark Mode</button>
+</header>
+
+<div class="gallery">
+
+    <div class="image" data-category="nature" data-caption="Beautiful Mountain">
+        <img src="img1.jgp.jpeg" loading="lazy">
+        <span class="like">❤️</span>
+    </div>
+
+    <div class="image" data-category="animals" data-caption="Cute Puppy">
+        <img src="img2.jgp.jpeg" loading="lazy">
+        <span class="like">❤️</span>
+    </div>
+
+    <div class="image" data-category="cars" data-caption="Sports Car">
+        <img src="img3.jgp.jpeg" loading="lazy">
+        <span class="like">❤️</span>
+    </div>
+
+    <div class="image" data-category="nature" data-caption="Green Forest">
+        <img src="img4.jgp.jpeg" loading="lazy">
+        <span class="like">❤️</span>
+    </div>
+
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <span id="closeBtn">&times;</span>
+    <button id="prevBtn" class="navBtn">⟨</button>
+    <img id="popupImg" src="">
+    <button id="nextBtn" class="navBtn">⟩</button>
+
+    <p id="caption"></p>
+
+    <!-- Buttons -->
+    <div class="controls">
+        <button id="zoomIn">Zoom +</button>
+        <button id="zoomOut">Zoom -</button>
+        <button id="downloadBtn">Download</button>
+        <button id="slideShowBtn">▶ Auto</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
